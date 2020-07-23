@@ -1,1 +1,1 @@
-[Page 2](Page 2)
+[Page 2](https://github.com/tbertels/alertR/wiki/Page-2)
